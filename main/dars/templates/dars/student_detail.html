@@ -1,0 +1,9 @@
+<h1>{{ student.name }}</h1>
+{% if student.image %}
+    <img src="{{ student.image.url }}" width="150">
+{% endif %}
+<p>Email: {{ student.email }}</p>
+<p>Yosh: {{ student.age }}</p>
+<p>Kurs: {{ student.course.name }}</p>
+<a href="{% url 'course_students' student.course.id %}">Kursga qaytish</a>
+<a href="{% url 'home' %}">Bosh sahifa</a>

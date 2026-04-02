@@ -1,0 +1,12 @@
+<h1>{{ course.name }} kursi talabalari</h1>
+<ul>
+    {% for student in students %}
+        <li>
+            <a href="{% url 'student_detail' student.id %}">{{ student.name }}</a>
+            {% if student.image %}
+                <br><img src="{{ student.image.url }}" width="100">
+            {% endif %}
+        </li>
+    {% endfor %}
+</ul>
+<a href="{% url 'home' %}">Bosh sahifa</a>
